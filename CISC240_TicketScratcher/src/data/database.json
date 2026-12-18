@@ -1,0 +1,54 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "username": "itznxthaniel",
+            "password": "ca078d3224d6457b13dbb6d613073978bde8a104700008329246f8ff07b0935c",
+            "balance": 11.0,
+            "profit": 0.0,
+            "tickets_bought": 2,
+            "tickets_won": 0,
+            "tickets_lost": 2,
+            "tickets": [
+                {
+                    "id": "8927d086dd709ba3cfda32219068b5b478b39acd4ff71ff4a4df3f8b004f546e",
+                    "scratched": true,
+                    "winnings": 0.0
+                },
+                {
+                    "id": "b8eed9ff0d04d85dd16ff5406c69671506787a216446facb6c538c89619e1fb1",
+                    "scratched": true,
+                    "winnings": 0.0
+                }
+            ]
+        }
+    ],
+    "tickets": [
+        {
+            "id": "8927d086dd709ba3cfda32219068b5b478b39acd4ff71ff4a4df3f8b004f546e",
+            "cost": 2,
+            "winning_emoji": "\ud83d\ude0e",
+            "scratch_emojis": [
+                "\ud83d\udcb5",
+                "\ud83d\ude1c",
+                "\ud83d\ude1c",
+                "\ud83d\udcb5",
+                "\ud83d\udcb5",
+                "\ud83d\ude00"
+            ]
+        },
+        {
+            "id": "b8eed9ff0d04d85dd16ff5406c69671506787a216446facb6c538c89619e1fb1",
+            "cost": 2,
+            "winning_emoji": "\ud83d\udcb5",
+            "scratch_emojis": [
+                "\ud83d\ude1c",
+                "\ud83d\ude0e",
+                "\ud83d\ude0e",
+                "\ud83d\udc9e",
+                "\ud83d\ude00",
+                "\ud83d\ude1c"
+            ]
+        }
+    ]
+}
